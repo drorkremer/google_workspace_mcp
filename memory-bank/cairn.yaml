@@ -1,0 +1,10 @@
+protocol: cairn/v1
+template: solo-mixed@1
+project:
+  slug: google-workspace-mcp
+  aliases: [gws-mcp, workspace-mcp]
+  sensitivity: personal
+  owners: [dror]
+layer_bindings:
+  project:
+    parents: [openclaw]
